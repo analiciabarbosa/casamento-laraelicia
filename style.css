@@ -910,3 +910,17 @@ footer {
     background-color: transparent;
     color: var(--terracota);
 }
+/* FUNDO ILUSTRADO COM SOBREPOSIÇÃO MARROM */
+
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(104, 45, 27, 0.65),
+            rgba(104, 45, 27, 0.65)
+        ),
+        url("imagens/capa-convite.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
