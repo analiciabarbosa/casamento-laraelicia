@@ -1,0 +1,912 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+:root {
+    --creme: #f5e7d6;
+    --creme-claro: #fbf5ed;
+    --marrom: #682d1b;
+    --marrom-escuro: #3b180e;
+    --terracota: #a66b52;
+    --dourado: #d8b66b;
+    --texto: #4b2619;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--creme);
+    color: var(--texto);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.menu {
+    width: 100%;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--creme-claro);
+    position: relative;
+    z-index: 10;
+}
+
+.menu-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    color: var(--marrom);
+    letter-spacing: 4px;
+}
+
+.menu-links {
+    display: flex;
+    gap: 28px;
+}
+
+.menu-links a {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.menu-links a:hover {
+    color: var(--terracota);
+}
+
+
+/* =========================
+   CAPA
+========================= */
+
+.hero {
+    min-height: 85vh;
+    background:
+        linear-gradient(
+            rgba(59, 24, 14, 0.15),
+            rgba(59, 24, 14, 0.15)
+        ),
+        url("capa-ilustrada.png");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 800px;
+    padding: 55px 30px;
+    color: var(--creme);
+}
+
+.hero-small {
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(65px, 10vw, 130px);
+    line-height: 1;
+}
+
+.hero h1 span {
+    color: var(--dourado);
+    font-style: italic;
+}
+
+.hero-divider {
+    width: 100px;
+    height: 1px;
+    background: var(--dourado);
+    margin: 35px auto;
+}
+
+.hero-date {
+    font-size: 17px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.hero-location {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    border: 1px solid var(--dourado);
+    padding: 16px 30px;
+    color: var(--creme);
+    font-size: 11px;
+    letter-spacing: 3px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--dourado);
+    color: var(--marrom-escuro);
+}
+
+
+/* =========================
+   SEÇÕES
+========================= */
+
+.section {
+    padding: 100px 7%;
+    text-align: center;
+}
+
+.section-label {
+    font-size: 10px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: var(--terracota);
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    font-size: clamp(42px, 6vw, 65px);
+    margin-bottom: 35px;
+    color: var(--marrom);
+}
+
+.section-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.story-text {
+    max-width: 650px;
+    margin: 20px auto;
+    line-height: 2;
+    font-size: 15px;
+}
+
+.sun-decoration {
+    width: 130px;
+    margin: 45px auto 0;
+}
+
+.sun-decoration img {
+    width: 100%;
+}
+
+
+/* =========================
+   DETALHES
+========================= */
+
+.detalhes {
+    background: var(--creme-claro);
+}
+
+.details-grid {
+    max-width: 1000px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.detail-card {
+    padding: 40px 25px;
+    border: 1px solid var(--dourado);
+    background: rgba(255,255,255,0.25);
+}
+
+.detail-icon {
+    font-size: 30px;
+    color: var(--terracota);
+    margin-bottom: 15px;
+    display: block;
+}
+
+.detail-card h3 {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: var(--marrom);
+}
+
+.detail-card p {
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.detail-secondary {
+    margin-top: 8px;
+    color: var(--terracota);
+    font-size: 11px !important;
+}
+
+
+/* =========================
+   CRONOGRAMA
+========================= */
+
+.programacao {
+    background: var(--marrom);
+    padding: 90px 5%;
+}
+
+.schedule-frame {
+    max-width: 950px;
+    margin: auto;
+    background: var(--creme);
+    position: relative;
+    padding: 75px 8% 60px;
+    border: 2px solid var(--dourado);
+    outline: 1px solid var(--dourado);
+    outline-offset: 8px;
+}
+
+.schedule-top-decoration {
+    position: absolute;
+    top: 18px;
+    left: 0;
+    right: 0;
+    color: var(--dourado);
+    font-size: 28px;
+}
+
+.schedule-frame .section-label {
+    color: var(--terracota);
+}
+
+.schedule-frame h2 {
+    color: var(--marrom);
+    margin-bottom: 20px;
+}
+
+.schedule-intro {
+    max-width: 600px;
+    margin: 0 auto 50px;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.timeline {
+    max-width: 700px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 30px;
+    width: 1px;
+    background: var(--dourado);
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 105px 1fr;
+    gap: 25px;
+    position: relative;
+    padding: 25px 0;
+    text-align: left;
+    border-bottom: 1px solid rgba(104,45,27,0.25);
+}
+
+.timeline-item:last-child {
+    border-bottom: none;
+}
+
+.timeline-time {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    color: var(--marrom);
+    font-size: 17px;
+    padding-left: 55px;
+    white-space: nowrap;
+    position: relative;
+}
+
+.timeline-time::before {
+    content: "✦";
+    position: absolute;
+    left: 21px;
+    top: 0;
+    color: var(--terracota);
+    font-size: 15px;
+    background: var(--creme);
+    z-index: 2;
+}
+
+.timeline-content h3 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: var(--marrom);
+}
+
+.timeline-content p {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #775849;
+}
+
+.schedule-bottom {
+    margin-top: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    color: var(--terracota);
+}
+
+.schedule-bottom span {
+    color: var(--dourado);
+    font-size: 20px;
+}
+
+.schedule-bottom p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+}
+
+
+/* =========================
+   LOCAL
+========================= */
+
+.local {
+    background: var(--creme-claro);
+}
+
+.local-card {
+    max-width: 900px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid var(--dourado);
+    background: var(--creme);
+}
+
+.local-image {
+    overflow: hidden;
+    min-height: 350px;
+}
+
+.local-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.local-info {
+    padding: 50px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.local-info h3 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.local-info p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.local-cep {
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--marrom);
+    color: var(--creme);
+    padding: 16px 25px;
+    letter-spacing: 2px;
+    font-size: 10px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: var(--terracota);
+}
+
+
+/* =========================
+   TRAJE
+========================= */
+
+.traje {
+    background: var(--creme);
+}
+
+.dresscode-box {
+    max-width: 650px;
+    margin: auto;
+    border: 1px solid var(--dourado);
+    padding: 55px 35px;
+}
+
+.dresscode-decoration {
+    font-size: 35px;
+    color: var(--dourado);
+    margin-bottom: 20px;
+}
+
+.dresscode-box h3 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.dresscode-box p {
+    font-size: 14px;
+    line-height: 2;
+    max-width: 500px;
+    margin: 15px auto;
+}
+
+
+/* =========================
+   RSVP
+========================= */
+
+.rsvp {
+    background: var(--marrom);
+    color: var(--creme);
+}
+
+.rsvp .section-label {
+    color: var(--dourado);
+}
+
+.rsvp h2 {
+    color: var(--creme);
+}
+
+.rsvp-intro {
+    max-width: 550px;
+    margin: 0 auto 45px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+#rsvp-form {
+    max-width: 650px;
+    margin: auto;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 28px;
+}
+
+.form-group > label {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+#rsvp-form input[type="text"],
+#rsvp-form textarea {
+    width: 100%;
+    background: var(--creme);
+    border: 1px solid var(--dourado);
+    padding: 18px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    color: var(--marrom);
+    outline: none;
+}
+
+#rsvp-form textarea {
+    resize: vertical;
+}
+
+#rsvp-form input:focus,
+#rsvp-form textarea:focus {
+    border-color: white;
+}
+
+.radio-option {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.radio-label input {
+    accent-color: var(--dourado);
+    width: 18px;
+    height: 18px;
+}
+
+.rsvp-button {
+    width: 100%;
+    padding: 20px;
+    background: var(--dourado);
+    color: var(--marrom-escuro);
+    border: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rsvp-button:hover {
+    background: var(--creme);
+}
+
+.rsvp-button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#rsvp-message {
+    text-align: center;
+    line-height: 1.8;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.closing {
+    background: var(--creme-claro);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.closing-content > p:first-child {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+}
+
+.closing h2 {
+    font-size: clamp(55px, 8vw, 90px);
+    color: var(--marrom);
+    margin: 20px 0;
+}
+
+.closing h2 span {
+    font-style: italic;
+    color: var(--terracota);
+}
+
+.closing-content > p:nth-of-type(2) {
+    font-size: 13px;
+    letter-spacing: 4px;
+}
+
+.closing-sun {
+    width: 100px;
+    margin: 35px auto;
+}
+
+.closing-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    color: var(--terracota);
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    background: var(--marrom-escuro);
+    color: var(--creme);
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+
+    .menu {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .local-card {
+        grid-template-columns: 1fr;
+    }
+
+    .local-image {
+        min-height: 300px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .menu {
+        padding: 20px 15px;
+    }
+
+    .menu-links a {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero-content {
+        padding: 30px 10px;
+    }
+
+    .hero-small {
+        letter-spacing: 3px;
+        font-size: 9px;
+    }
+
+    .hero-date {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    .hero-location {
+        font-size: 10px;
+    }
+
+    .section {
+        padding: 70px 20px;
+    }
+
+    .section-label {
+        letter-spacing: 3px;
+        font-size: 9px;
+    }
+
+    .story-text {
+        font-size: 13px;
+    }
+
+    .details-grid {
+        gap: 15px;
+    }
+
+    .detail-card {
+        padding: 30px 20px;
+    }
+
+    .programacao {
+        padding: 55px 15px;
+    }
+
+    .schedule-frame {
+        padding: 55px 18px 40px;
+        outline-offset: 4px;
+    }
+
+    .schedule-intro {
+        font-size: 12px;
+        margin-bottom: 30px;
+    }
+
+    .timeline::before {
+        left: 16px;
+    }
+
+    .timeline-item {
+        grid-template-columns: 85px 1fr;
+        gap: 10px;
+        padding: 22px 0;
+    }
+
+    .timeline-time {
+        font-size: 13px;
+        padding-left: 28px;
+    }
+
+    .timeline-time::before {
+        left: 4px;
+        font-size: 12px;
+    }
+
+    .timeline-content h3 {
+        font-size: 25px;
+    }
+
+    .timeline-content p {
+        font-size: 11px;
+    }
+
+    .schedule-bottom {
+        gap: 10px;
+    }
+
+    .schedule-bottom p {
+        font-size: 21px;
+    }
+
+    .local-image {
+        min-height: 240px;
+    }
+
+    .local-info {
+        padding: 35px 20px;
+    }
+
+    .local-info h3 {
+        font-size: 32px;
+    }
+
+    .dresscode-box {
+        padding: 40px 20px;
+    }
+
+    .dresscode-box h3 {
+        font-size: 34px;
+    }
+
+    .dresscode-box p {
+        font-size: 12px;
+    }
+
+    .rsvp-intro {
+        font-size: 12px;
+    }
+
+    #rsvp-form input[type="text"],
+    #rsvp-form textarea {
+        padding: 15px;
+    }
+
+    .rsvp-button {
+        padding: 18px 10px;
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .closing {
+        padding: 70px 20px;
+    }
+
+    .closing-text {
+        font-size: 22px;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+/* =========================
+   DRESS CODE MOODBOARD
+========================= */
+
+.dresscode-text {
+    max-width: 650px;
+    margin: 20px auto 35px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.dresscode-moodboard {
+    width: 100%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.dresscode-moodboard img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .dresscode-moodboard {
+        width: 100%;
+        margin: 25px auto;
+    }
+
+    .dresscode-text {
+        padding: 0 10px;
+    }
+
+}
+/* =========================
+   LISTA DE PRESENTES
+========================= */
+
+.presentes-button-container {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.presentes-button {
+    display: inline-block;
+    padding: 16px 30px;
+    text-decoration: none;
+    background-color: var(--terracota);
+    color: var(--cream);
+    border: 1px solid var(--terracota);
+    letter-spacing: 3px;
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.presentes-button:hover {
+    background-color: transparent;
+    color: var(--terracota);
+}
