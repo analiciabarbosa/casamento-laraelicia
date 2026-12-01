@@ -924,3 +924,22 @@ footer {
     background-position: center;
     background-repeat: no-repeat;
 }
+@media (max-width: 768px) {
+    .hero {
+        background-position: center;
+        background-size: cover;
+        min-height: 100vh;
+    }
+}
+/* AJUSTES EXCLUSIVOS PARA CELULAR */
+@media screen and (max-width: 768px) {
+
+    .hero {
+        min-height: 100svh;
+        height: auto;
+        padding: 70px 20px;
+        background-size: cover;
+        background-position: center center;
+    }
+
+}
