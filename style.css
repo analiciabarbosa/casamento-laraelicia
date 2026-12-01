@@ -931,15 +931,13 @@ footer {
         min-height: 100vh;
     }
 }
-/* AJUSTES EXCLUSIVOS PARA CELULAR */
+/* AJUSTE DA CAPA NO CELULAR */
 @media screen and (max-width: 768px) {
-
     .hero {
-        min-height: 100svh;
-        height: auto;
-        padding: 70px 20px;
-        background-size: cover;
+        min-height: 850px;
+        height: 850px;
+        background-size: auto 100%;
         background-position: center center;
+        background-repeat: no-repeat;
     }
-
 }
