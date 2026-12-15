@@ -924,20 +924,17 @@ footer {
     background-position: center;
     background-repeat: no-repeat;
 }
-@media (max-width: 768px) {
-    .hero {
-        background-position: center;
-        background-size: cover;
-        min-height: 100vh;
-    }
-}
-/* AJUSTE DA CAPA NO CELULAR */
+
+/* CAPA PARA CELULAR */
 @media screen and (max-width: 768px) {
     .hero {
-        min-height: 850px;
-        height: 850px;
-        background-size: auto 100%;
-        background-position: center center;
-        background-repeat: no-repeat;
+        min-height: 100svh;
+        height: auto;
+        padding: 100px 20px;
+
+        background-size: 100% 100%, 100% auto;
+        background-position: center center, center center;
+        background-repeat: no-repeat, no-repeat;
+        background-color: #682d1b;
     }
 }
